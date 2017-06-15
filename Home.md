@@ -1,2 +1,2 @@
-Welcome to the myStudy wiki!
-[antlr学习](https://github.com/wnh5/myStudy.wiki.git)
+Welcome to the myStudy wiki!<br>
+[antlr学习](https://github.com/wnh5/myStudy/wiki/antlr%E5%AD%A6%E4%B9%A0)
