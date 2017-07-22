@@ -3,4 +3,6 @@ Welcome to the myStudy wiki!<br>
 <br>
 [postgres_study](https://github.com/wnh5/myStudy/wiki/postgres_study)
 <br>
+[SQLAlchemy](https://github.com/wnh5/myStudy/wiki/SQLAlchemy)
+<br>
 [git命令](https://github.com/wnh5/myStudy/wiki/git%E5%91%BD%E4%BB%A4)
