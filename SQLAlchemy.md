@@ -200,3 +200,89 @@ session.query(func.count('*')).select_from(User).scalar()
 如果我们明确表达计数是根据User表的主键的话，可以省略select_from(User):
 
 session.query(func.count(User.id)).scalar()
+
+code:
+#!/usr/bin/python
+#coding=utf-8 
+
+'''
+Created on 2017年7月22日
+
+@author: qianfen
+
+postgres测试使用ORM:sqlalchemy
+
+postgres=# \d test
+                              Table "public.test"
+ Column |       Type        |                     Modifiers                     
+--------+-------------------+---------------------------------------------------
+ id     | integer           | not null default nextval('test_id_seq'::regclass)
+ num    | integer           | 
+ data   | character varying | 
+Indexes:
+    "test_pkey" PRIMARY KEY, btree (id)
+
+'''
+import  sqlalchemy  as  sqla 
+import  sqlalchemy.orm  as  sqlorm 
+from  sqlalchemy.ext.declarative  import  declarative_base  as  sqla_declarative_base 
+
+Base   =  sqla_declarative_base () 
+
+import sys
+import psycopg2
+
+Base   =  sqla_declarative_base () 
+class   Test ( Base ): 
+    __tablename__  =   'test' 
+    id  =  sqla.Column ( 'id' ,  sqla.Integer ,  primary_key = True ) 
+    num  =  sqla.Column ( 'num' ,  sqla.Integer ) 
+    data = sqla.Column ( 'data' ,  sqla.String ) 
+    def toString(self):
+        return "%d,%d,%s" % (self.id,self.num,self.data)
+
+
+class PostgresAlchemy(object):
+    def __init__(self):
+        self.url = "postgresql+psycopg2://qianfen:postgres@localhost:5432/postgres"
+        self.engine  =  sqla.create_engine ( self.url ,  echo = True ) 
+        Base.metadata.bind  =  self.engine 
+        Base.metadata.create_all () 
+        self.Session   =  sqlorm.scoped_session ( sqlorm.sessionmaker ( bind = self.engine )) 
+          
+    
+    def insert(self,num,data):
+        test  =   Test ( num = num, data=data ) 
+        session  =   self.Session () 
+        try : 
+            session . add ( test ) 
+            session . flush () 
+            session . commit () 
+        finally : 
+            session . close () 
+        
+    def selectAll(self):
+        session = self.Session()
+        try:
+            for row in session.query(Test).order_by(Test.id):
+                print row.toString()
+        finally:
+            session.close()
+    
+    def selectById(self,id):
+        session = self.Session()
+        try:
+            for row in session.query(Test).filter(Test.id==id).order_by(Test.id):
+                print row.toString()
+        finally:
+            session.close()
+    
+if __name__ == '__main__':
+    pg = PostgresAlchemy()
+#     pg.insert(100, "orm test ok?")
+    pg.selectAll()
+    pg.selectById(10)
+    pg.selectById(16)
+    
+
+
