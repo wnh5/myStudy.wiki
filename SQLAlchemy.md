@@ -202,6 +202,7 @@ session.query(func.count('*')).select_from(User).scalar()
 session.query(func.count(User.id)).scalar()
 
 code:
+`
 #!/usr/bin/python
 #coding=utf-8 
 
@@ -285,4 +286,4 @@ if __name__ == '__main__':
     pg.selectById(16)
     
 
-
+`
