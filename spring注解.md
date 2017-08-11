@@ -4,14 +4,14 @@
 @Repository用于标注数据访问组件，即DAO组件
 @Component泛指组件，当组件不好归类的时候，我们可以使用这个注解进行标注。
 
-`
+   `
     @Service  
    public class VentorServiceImpl implements IVentorService {     
    }  
    @Component  
    public class VentorDaoImpl implements IVentorDao  {   
    }  
-`
+   `
 <br>
 在一个稍大的项目中，如果组件采用xml的bean定义来配置，显然会增加配置文件的体积，查找以及维护起来也不太方便。 
 Spring2.5为我们引入了组件自动扫描机制，他在类路径下寻找标注了上述注解的类，并把这些类纳入进spring容器中管理。
