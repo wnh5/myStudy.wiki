@@ -8,3 +8,5 @@ Welcome to the myStudy wiki!<br>
 [git命令](https://github.com/wnh5/myStudy/wiki/git%E5%91%BD%E4%BB%A4)
 <br>
 [spring注解](https://github.com/wnh5/myStudy/wiki/spring%E6%B3%A8%E8%A7%A3)
+<br>
+[mac快捷键](https://github.com/wnh5/myStudy/wiki/mac%E5%BF%AB%E6%8D%B7%E9%94%AE)
