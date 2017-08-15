@@ -10,3 +10,5 @@ Welcome to the myStudy wiki!<br>
 [spring注解](https://github.com/wnh5/myStudy/wiki/spring%E6%B3%A8%E8%A7%A3)
 <br>
 [mac快捷键](https://github.com/wnh5/myStudy/wiki/mac%E5%BF%AB%E6%8D%B7%E9%94%AE)
+
+[github上的markdown语法](https://github.com/wnh5/myStudy/wiki/GitHub%E4%B8%8AMarkdown%E8%AF%AD%E6%B3%95)
