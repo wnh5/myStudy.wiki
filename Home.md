@@ -14,3 +14,4 @@ Welcome to the myStudy wiki!<br>
 [github上的markdown语法](https://github.com/wnh5/myStudy/wiki/GitHub%E4%B8%8AMarkdown%E8%AF%AD%E6%B3%95)
 
 [python学习之django框架](http://code.ziqiangxuetang.com/django/django-tutorial.html)
+[python资源](https://github.com/tingtinglu/awesome-python-cn)
