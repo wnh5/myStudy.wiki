@@ -17,7 +17,7 @@ make install
 
     CREATE FOREIGN TABLE test_table (
         id bigint,
-        name Text,
+        name Text
     )
     SERVER file_fdw_server
     OPTIONS (format 'csv', filename '/Users/liuche/tmp/test_table.txt', delimiter ',');
