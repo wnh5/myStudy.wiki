@@ -11,6 +11,7 @@
 
 # 编写.gitignore文件后，发现没有起作用，此时需要清理一下cache
 #.idea文件夹,-r 表示删除cache文件夹
+
 git rm -r --cache .idea
 
 git commit -m '(gitignore commit and remove .idea)'
