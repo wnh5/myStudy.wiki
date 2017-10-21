@@ -16,3 +16,5 @@ Welcome to the myStudy wiki!<br>
 [python学习之django框架](http://code.ziqiangxuetang.com/django/django-tutorial.html)
 
 [python资源](https://github.com/tingtinglu/awesome-python-cn)
+
+[markdone语法](http://www.appinn.com/markdown/#p)
