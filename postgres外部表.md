@@ -10,9 +10,10 @@ make install
 
 然后进入数据库中，执行以下SQL把file_fdw安装上：
 
-CREATE EXTENSION file_fdw;
-
-CREATE SERVER file_fdw_server FOREIGN DATA WRAPPER file_fdw;
+    CREATE EXTENSION file_fdw;
+    CREATE SERVER file_fdw_server FOREIGN DATA WRAPPER file_fdw;
+    grant usage on foreign data wrapper file_fdw to liuche;
+    revoke usage on foreign data wrapper file_fdw from liuche;
 
     CREATE FOREIGN TABLE test_table (
         id bigint,
