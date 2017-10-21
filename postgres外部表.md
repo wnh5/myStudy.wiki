@@ -2,8 +2,7 @@
 
 需要先安装file_fdw，一般是进到PostgreSQL的源码包中的contrib/file_fdw目录下，执行：
 
-`
-make
+`make
 
 make install
 `
