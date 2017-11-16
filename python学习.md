@@ -16,3 +16,10 @@
     cmake -D CMAKE_BUILD_TYPE=RELEASE -D CMAKE_INSTALL_PREFIX=/usr/local-D BUILD_PYTHON_SUPPORT=ON -D BUILD_EXAMPLES=ON ..
     make -j4表示开4个线程来进行编译
     sudo make install
+
+3.https链接
+
+    conn = httplib.HTTPSConnection(self.url_host)
+    sock = socket.create_connection((conn.host, conn.port))
+    conn.sock = ssl.wrap_socket(sock, conn.key_file, conn.cert_file, ssl_version=ssl.PROTOCOL_TLSv1)
+
