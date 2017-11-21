@@ -15,3 +15,30 @@
 git rm -r --cache .idea
 
 git commit -m '(gitignore commit and remove .idea)'
+
+# 两个代码仓库合并
+```
+r1(master)->r2(xxxx分支):r1代码库合并到r2
+#拉取r2代码库
+git clone r2
+#切换到本地r2代码库目录
+cd r2
+#获取分支元数据
+git fetch
+#假设r2分支
+#http://gitlab.alipay-inc.com/r2/xxxx
+#本地分支切换
+git checkout xxxx
+#确认当前本地分支
+git branch
+
+#mainstation名称随便取
+git remote add mainstation r1
+#从主站仓库中抓取数据到本仓库
+git fetch mainstation
+
+执行合并命令合并主站的主干代码：
+git merge mainstation/master
+#代码提交git
+git push
+```
